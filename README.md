@@ -2,7 +2,6 @@
 
 
 
-## I'm a Data Engineering student looking for opportunities to improve my Data Science skills!
 
 
 
@@ -29,8 +28,6 @@
 
 ### Connect with me:
 
-[<img align="left" alt="codeSTACKr | LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />][linkedin]
-[<img align="left" alt="codeSTACKr | Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />][instagram]
 
 
 <br />
@@ -41,8 +38,5 @@
 
 
 
-[instagram]: https://www.instagram.com/bonhowi/
-[linkedin]: https://www.linkedin.com/in/bartoszadamiec/
-[discord]: BonJowi#0119
 
 
