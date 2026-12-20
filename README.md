@@ -1,4 +1,4 @@
-### Hi there, I'm Bartek - aka [BonHowi][linkedin] 👋
+### Hi there, I'm Bartek - aka BonHowi 👋
 
 
 
